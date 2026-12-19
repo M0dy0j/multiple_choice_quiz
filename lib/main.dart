@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:multiple_choice_quiz/quiz_brain.dart';
 import 'package:multiple_choice_quiz/result.dart';
 
@@ -142,8 +142,8 @@ class QuizPageState extends State<QuizPage> {
                           leading: Radio<int>(
                             value: index,
                             groupValue: _choice,
-                            fillColor: MaterialStateProperty.resolveWith<Color>(
-                                (Set<MaterialState> states) {
+                            fillColor: WidgetStateProperty.resolveWith<Color>(
+                                (Set<WidgetState> states) {
                               return (_choice != null)
                                   ? Colors.yellow
                                   : Colors.amber;

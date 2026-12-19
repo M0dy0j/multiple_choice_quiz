@@ -1,11 +1,10 @@
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ResultPage extends StatefulWidget {
   final int score;
   final int fullMark;
-  const ResultPage({Key? key, required this.score, required this.fullMark})
-      : super(key: key);
+  const ResultPage({super.key, required this.score, required this.fullMark});
   @override
   State<ResultPage> createState() => _ResultPageState();
 }

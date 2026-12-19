@@ -1,17 +1,27 @@
-# multiple_choice_quiz
+# Multiple Choice Quiz
 
-# Our Goal
-* In this tutorial we will be reviewing Stateful and Stateless Widgets as well as learning about the fundamental building blocks of Object Oriented Programming (OOP) - Classes and Objects.
+A Flutter quiz app that asks multiple-choice questions, scores the answers and shows the result.
 
-# What you will create
-* We’re going to make a quiz app that tests your general knowledge. As one of the most popular types of apps on the app stores, you can create your own quiz for other people to enjoy!
+## Features
 
-# What you will learn
-* Modularising your code into separate classes.
-* Dart classes and objects.
-* Using class constructors.
-* Extracting Widgets to refactor your code.
-* private and public modifiers in Dart.
-* How to use Dart lists.
-* How to Use Radio Button Widget
+- Question bank kept in a `QuizBrain` class
+- Score tracking and a result screen
+- Practice in stateful widgets and object-oriented Dart
 
+## Built with
+
+Flutter
+
+## Run it
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Status
+
+Updated in December 2026 to Dart 3 and Flutter 3.50 (packages upgraded, analyzer errors fixed).
+
+---
+Made by [Mohammed Abu Joma](https://github.com/M0dy0j)
